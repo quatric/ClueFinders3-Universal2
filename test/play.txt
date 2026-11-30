@@ -1,0 +1,13 @@
+wait 55
+shot signin.png
+click 568 535
+wait 3
+key S
+key a
+key m
+click 712 535
+wait 8
+shot levels.png
+click 912 612
+wait 15
+shot intro.png
